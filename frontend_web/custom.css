@@ -1,0 +1,104 @@
+body {
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #2563eb;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.lesson-card {
+  background: #fff;
+  border: 2px solid #a5b4fc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 24px 8px;
+  text-align: center;
+  font-size: 1.5rem;
+  color: #2563eb;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.lesson-card:hover {
+  border-color: #2563eb;
+  background: #e0e7ff;
+}
+
+.practice-area {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 32px;
+  margin-bottom: 32px;
+}
+
+.sign-img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.webcam {
+  width: 100%;
+  max-width: 320px;
+  height: 180px;
+  background: #222;
+  border-radius: 8px;
+  border: 2px solid #2563eb;
+  margin-bottom: 16px;
+}
+
+input[type="file"] {
+  margin-bottom: 16px;
+}
+
+button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #1d4ed8;
+}
+
+.feedback {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 16px;
+  min-height: 32px;
+}
+
+.success {
+  color: #16a34a;
+}
+.error {
+  color: #dc2626;
+}

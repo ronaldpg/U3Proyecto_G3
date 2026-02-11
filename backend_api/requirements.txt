@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+opencv-python==4.8.0.76
+numpy==1.24.3
+python-multipart
+mediapipe==0.10.5
+scikit-learn==1.3.0
+joblib

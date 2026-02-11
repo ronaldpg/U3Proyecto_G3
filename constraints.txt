@@ -1,0 +1,4 @@
+# Constraints file para pip
+# Asegura que numpy se mantiene en la version correcta durante toda la instalacion
+numpy==1.24.3
+typing-extensions<4.6.0
